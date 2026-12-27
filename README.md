@@ -1,49 +1,55 @@
 # Orbital Fortress
 
-An isometric arcade shooter for Windows x64, built with Godot 4.8 Standard.
-The interface supports English and German. Press Esc to change Language.
-The gettext catalogs in Fortress/Localization use English source strings.
-Keep format placeholders intact when translating. The [pilot guide](Fortress/Instructions.txt)
-covers the controls, scoring, and all five sectors in English.
+**An isometric arcade shooter for Windows x64** · Single player · Gamepad or keyboard · English and German
 
-## Run the game
+![A fighter trades fire with a drone between the cranes of the orbital shipyard.](screenshots/shipyard.png)
 
-1. Import `Fortress/project.godot` in Godot.
-2. Wait for the asset import to finish and press F5.
-3. Select a sector with Left/Right on the title screen. Press Enter or A to launch.
+Fly low to hit a fuel depot, climb to clear a wall, then brake hard to let a Hunter overshoot. In **Orbital Fortress**, lining up a shot means matching your target’s altitude while the next obstacle is already closing in.
 
-New pilots start in Gateway. Completing each sector unlocks the next one.
-Records belong to the pilot who started the flight. Checkpoints last for one flight.
+## Download and play
 
-In the editor or a debug build, press F9 for unranked sector tests and Goliath practice. F3 toggles performance statistics.
+1. Open **Releases** on this repository and select the latest release.
+2. Under **Assets**, download the **Windows x64 ZIP**. The two archives labelled *Source code* contain the files from this public page.
+3. Extract the entire ZIP and run the included `.exe`. No Godot installation is required.
 
-## Project layout
+Press **Enter** or **A** to launch. Your first pilot starts in **Gateway**. Finish a sector to unlock the next one. Each pilot keeps separate medals, high scores, control settings and progress. Checkpoints last for the current flight.
 
-| Path | Contents |
-| --- | --- |
-| `Fortress/Main.tscn`, `Fortress/Main.gd` | Entry point and flight loop |
-| `Fortress/Core/` | Input, pilot profiles and audio |
-| `Fortress/Gameplay/` | Fighter, enemies, obstacles and boss weapons |
-| `Fortress/Levels/` | Routes and encounters in Gateway, Sentinel, The Foundry, The Shipyard and The Void |
-| `Fortress/Rendering/` | Models, scenery, effects and shaders |
-| `Fortress/UI/` | HUD and menus |
-| `Fortress/Assets/` | Sounds, graphics and icons |
-| `SyncVersion.gd` | Windows export version synchronization |
+## Five sectors · 21 km
 
-## Export for Windows
+| Sector | Distance | Flight plan |
+| --- | ---: | --- |
+| 01 · Gateway | 3,000 m | Learn the gates, follow the chevrons and try to hit all 32 targets in one flight. |
+| 02 · Sentinel | 3,500 m | Fight through defended fuel depots and take on Goliath. |
+| 03 · The Foundry | 4,000 m | Slip under hydraulic presses, circle the production core and fly the escape route. |
+| 04 · The Shipyard | 4,500 m | Weave between welding arcs and moving cargo. Two turns change your approach to the fleet. |
+| 05 · The Void | 6,000 m | Dodge mines, shake off Hunters and catch Leviathan before it jumps. |
 
-Install matching Godot 4.8 export templates. Select **Project → Export → Windows Desktop**.
-The executable contains the game data and appears in the repository root.
+| The asteroid run | Pursuit of Leviathan |
+| :---: | :---: |
+| ![The fighter threads a gap between asteroids above the flight grid.](screenshots/asteroids.png) | ![The fighter attacks Leviathan’s engines as the jump timer counts down.](screenshots/leviathan.png) |
 
-For a new release, edit `config/version` in `Fortress/project.godot`. Close the editor
-and run the following commands in the repository root with Godot on your PATH.
+## Default controls
 
-```powershell
-godot --headless --path Fortress --script ../SyncVersion.gd
-godot --headless --path Fortress --import
-godot --headless --path Fortress --export-release "Windows Desktop"
-```
+| Action | Gamepad | Keyboard / mouse |
+| --- | --- | --- |
+| Move left / right | Left stick | A / D |
+| Climb / descend | Pull back / push forward on the right stick | S / W |
+| Fire | RT | Space or left mouse button |
+| Boost | A | Shift |
+| Brake | B | Ctrl |
+| Pause / open menu | Menu / Start | Esc |
 
-Commit the project version, export preset, updated pilot guide and [changelog](CHANGELOG.md)
-together. Keep documentation and source comments in English. Track the Godot sidecar
-files ending in `.uid` and `.import`. Git ignores the generated executable and `.godot/` cache.
+Open **Controls** to remap inputs, reverse the altitude axis or toggle vibration on supported controllers. **Player profiles** also offers a single-stick layout. The interface follows your system language for German and defaults to English otherwise. Switch languages in the menu at any time. Voice alerts are in English.
+
+## First flight tips
+
+- **Watch the diamond.** It marks your position on the flight plane. Compare the height beside it with the altitude range above your target.
+- **Shoot the yellow tanks.** Destroying a fuel depot refills your tank. Flying into one costs a life.
+- **Release the trigger between targets.** Your pulse laser recharges when you stop firing. A pink bar counts down a temporary weapon boost.
+- **Respect the walls.** A shield blocks incoming fire. It cannot protect you from a closing gate.
+
+## Credits and notices
+
+Built with [Godot Engine](https://godotengine.org/) 4.8. *Orbital Dawn* plays on the title and results screens.
+
+This repository hosts public releases and documentation. The game source is maintained separately. [Godot and third-party notices](GODOT_NOTICES.txt) cover the engine and its components. They do not license the game or its artwork, music and recordings.
