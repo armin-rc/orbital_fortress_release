@@ -2,9 +2,7 @@
 
 [Back to the game overview](README.md)
 
-## 0.7.2 · Preview
-
-These changes are in the test build. Check **Releases** for the latest public download.
+## 0.7.2 · The Observatory
 
 - Chapter II fighters change from green to red as their armour and firepower increase. Longer survival and a higher recent kill ratio can raise their hull strength by up to 50% and their projectile damage by up to 25%.
 - Losing a fighter resets the difficulty for new arrivals. Enemies already on screen keep their colour and strength.
