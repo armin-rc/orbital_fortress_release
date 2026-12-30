@@ -1,64 +1,92 @@
 # Orbital Fortress
 
-An arcade flight game for Windows and Linux x86_64, built with Godot 4.8 Standard.
-The interface supports English and German. Press Esc to change Language.
-The gettext catalogs in Fortress/Localization use English source strings.
-Keep format placeholders intact when translating. The [pilot guide](Fortress/Instructions.txt)
-covers the controls, scoring, and all five sectors in English.
+**Single-player arcade shooter · Windows and Linux x64 · Gamepad or keyboard · English and German**
 
-## Rendering in 0.7.1
+![Orbital Fortress title screen with the red and white fighter banking over a planet](screenshots/ch0_title.png)
 
-Both chapters use Forward+ with a shadow-casting key light, cool fill and rim lights, and moderate SSAO. Check the Godot startup log for the active renderer. If Godot falls back to Compatibility, the SSAO pass is unavailable.
+Dive under a gate, line up a shot at a fuel depot and pull up before the next wall. Survive five isometric sectors and the camera swings overhead for a second chapter. Now the same fighter can fire in four directions, and enemies can come from all of them.
 
-The six presses in The Foundry use HP37 V03. Keep the GLB and the three extracted textures with their import files under `Fortress/Gameplay/Obstacles`. Godot animates the Ram node and keeps its contact face aligned with the collider. Blender is not required to run the project.
+**[What’s new](CHANGELOG.md)** · [Download and play](#download-and-play) · [Chapter I](#chapter-i-the-fortress) · [Chapter II](#chapter-ii-the-armada) · [Controls](#controls)
 
-## Run the game
+## Download and play
 
-1. Import `Fortress/project.godot` in Godot.
-2. Wait for the asset import to finish and press F5.
-3. Select Chapter I with Up/Down. Select a sector with Left/Right on the title screen. Press Enter or A to launch.
+Open **Releases** on this repository and choose the latest release. Under **Assets**, download the game archive for your system. The two *Source code* archives contain the public repository files only.
 
-Chapter I (The Fortress) contains all five playable sectors. In release builds, earn Bronze or better in each sector with the same pilot to unlock Chapter II (The Armada). Choose The Armada and press Enter or A to launch a six-minute horizontal shooter demo. The first five seconds are automatic. Move with the left stick or WASD, fire with RT or Space and use boost or brake to reposition. Refuel at the amber pump icons and collect pink cells to restore weapon charge. Defeat Warden by 02:00, navigate the striped bulkheads and survive the Observatory flythrough to 04:00. Destroy the three rotating targets on The Oculus and shoot the iris. The clock stops during this fight. Thread the presses in The Refinery and choose a star trail at the 230 km/h fork. The final 250 km/h channel features S-bends and twin cannons. Demo scores are temporary.
+| Platform | Download | Launch |
+| --- | --- | --- |
+| Windows x64 | Windows ZIP | Extract the archive and run the included `.exe`. |
+| Linux x86_64 | Linux `.tar.gz` | Extract the archive, open a terminal in the game folder and run the `.x86_64` file. |
 
-Destroy marked couriers for upgrades. Avoid enemy hulls and red-and-white deck guns even with the shield active. Tow the optional purple crate to one of three increasingly valuable receivers before its 45-second timer expires. Hit Warden’s four marked modules to expose the reactor.
+For example, to launch version 0.7.1 on Linux, run these commands from the extracted folder. Adjust the filename for other versions.
 
-Under **Esc → Audio**, adjust flight music separately for each chapter. Chapter II starts at 15%. Set it to 0% for a silent soundtrack. Chapter I starts at 0%.
-
-New pilots start in Gateway. Completing each sector unlocks the next one.
-Records belong to the pilot who started the flight. Checkpoints last for one flight.
-
-In the editor or a debug build, Chapter II is immediately playable without changing the pilot’s medals. Press F9 for unranked sector tests and Goliath practice. Switch chapters on the first row to test Chapter II at one of twenty time offsets with a selected weapon tier. F3 toggles performance statistics.
-
-## Project layout
-
-| Path | Contents |
-| --- | --- |
-| `Fortress/Main.tscn`, `Fortress/Main.gd` | Entry point and flight loop |
-| `Fortress/Core/` | Input, pilot profiles and audio |
-| `Fortress/Gameplay/` | Fighter, enemies, obstacles and boss weapons |
-| `Fortress/Levels/` | Routes and encounters in Gateway, Sentinel, The Foundry, The Shipyard and The Void |
-| `Fortress/Rendering/` | Models, scenery, effects and shaders |
-| `Fortress/UI/` | HUD and menus |
-| `Fortress/Assets/` | Sounds, graphics and icons |
-| `SyncVersion.gd` | Desktop export version synchronization |
-
-## Export for Windows and Linux
-
-Install matching Godot 4.8 export templates. Select **Project → Export** and choose **Windows Desktop** or **Linux**.
-The executable contains the game data and appears in the repository root.
-
-For a new release, edit `config/version` in `Fortress/project.godot`. Close the editor
-and run the following commands in the repository root with Godot on your PATH.
-
-```powershell
-godot --headless --path Fortress --script ../SyncVersion.gd
-godot --headless --path Fortress --import
-godot --headless --path Fortress --export-release "Windows Desktop"
-godot --headless --path Fortress --export-release "Linux"
+```sh
+chmod +x fortress_0.7.1.x86_64
+./fortress_0.7.1.x86_64
 ```
 
-On Linux, use `chmod +x fortress_0.7.1.x86_64` if a transfer removed the executable bit. New Linux installations use Godot’s per-user data directory for settings and pilots. See the pilot guide for details.
+No Godot installation is required. The game uses Godot’s Forward+ renderer. A Vulkan-capable graphics card with current drivers is recommended.
 
-Commit the project version, export presets, updated pilot guide and [changelog](CHANGELOG.md)
-together. Keep documentation and source comments in English. Track the Godot sidecar
-files ending in `.uid` and `.import`. Git ignores the generated executable and `.godot/` cache.
+Press **Enter** or **A** to start. Your first pilot begins in **Gateway**. Each pilot keeps separate progress, medals and high scores. You can switch between English and German in the menu. Cockpit voice alerts are in English.
+
+## Chapter I: The Fortress
+
+**Full campaign · 5 sectors · 21 km**
+
+![The fighter flies between a docked ship and yellow assembly cranes in The Shipyard](screenshots/ch1_shipyard.png)
+
+| Sector | Distance | Flight plan |
+| --- | ---: | --- |
+| 01 · Gateway | 3,000 m | Learn the gates, time your boosts and try to hit all 32 targets in one flight. |
+| 02 · Sentinel | 3,500 m | Fight through defended fuel depots and take on Goliath. |
+| 03 · The Foundry | 4,000 m | Slip under hydraulic presses and escape the production core. |
+| 04 · The Shipyard | 4,500 m | Dodge welding arcs and moving cargo as two turns change your approach to the fleet. |
+| 05 · The Void | 6,000 m | Evade mines, shake off Hunters and catch Leviathan before it jumps. |
+
+| The asteroid run | Pursuit of Leviathan |
+| :---: | :---: |
+| ![The fighter threads a gap in an asteroid field](screenshots/ch1_asteroids.png) | ![The fighter closes on Leviathan’s engines](screenshots/ch1_leviathan.png) |
+
+**First flight tip** — The diamond below your fighter marks its position on the flight plane. Match your altitude to the range above the target. Shoot yellow fuel tanks to refuel and release the trigger between targets to recharge your pulse laser.
+
+## Chapter II: The Armada
+
+**Playable demo · 6 minutes of flight · 2 bosses**
+
+Earn **Bronze or better in all five Chapter I sectors with the same pilot**. Return to the title screen and select Chapter II with Up or Down.
+
+![The fighter launches from a carrier deck in The Armada](screenshots/ch2_armada.png)
+
+- **The Armada** — Take control as the camera settles overhead. Hunt upgrade couriers and watch your six. A well-timed brake can send a pursuing Hunter flying past you.
+- **The Observatory** — Defeat The Warden, weave between striped bulkheads and fly beneath a glass canopy. Break the three rotating targets around The Oculus to expose its iris.
+- **The Refinery** — Time your run between hydraulic presses. Choose a route at the 230 km/h fork, then take on the final winding channel at 250 km/h.
+
+| Under the glass canopy | The Oculus |
+| :---: | :---: |
+| ![Fighters pass beneath the curved supports of the Observatory](screenshots/ch2_observatory.png) | ![The fighter faces the glowing iris of The Oculus](screenshots/ch2_the_oculus.png) |
+
+![Opposing hydraulic presses line the flight path through The Refinery](screenshots/ch2_the_refinery.png)
+
+**How far will you carry the cargo?** The first receiver pays 2,500 points. The second pays 5,000. Reach the last one for 10,000 points and a chance to collect an extra fighter. You have 45 seconds. Lose the fighter or miss the deadline and the cargo is gone.
+
+The demo ends after six minutes on the flight clock. The clock stops during The Oculus fight. Demo scores do not count towards pilot records.
+
+## Controls
+
+| Action | Gamepad | Keyboard |
+| --- | --- | --- |
+| Move left or right | Left stick | A / D |
+| Chapter I · Climb or descend | Right stick back / forward | S / W |
+| Chapter II · Move up or down | Left stick up / down | W / S |
+| Fire | RT | Space |
+| Boost | A | Shift |
+| Brake | B | Ctrl |
+| Pause and open menu | Menu / Start | Esc |
+| Toggle full screen | — | F11 |
+
+In Chapter II, press **E** for a tracking shot, **Q** for a short shield, **X** to switch between focused and spread fire, and **B** for a smart bomb. Check **Controls** for your pilot’s gamepad assignments, remapping and vibration options.
+
+## Credits and notices
+
+Built with [Godot Engine](https://godotengine.org/) 4.8. Soundtrack — *Orbital Dawn*.
+
+This repository hosts public releases and documentation. The game source is maintained separately. [Godot and third-party notices](GODOT_NOTICES.txt) cover the engine and its components. They do not license the game or its artwork, music and recordings.
