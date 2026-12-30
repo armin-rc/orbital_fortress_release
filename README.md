@@ -1,55 +1,64 @@
 # Orbital Fortress
 
-**An isometric arcade shooter for Windows x64** · Single player · Gamepad or keyboard · English and German
+An arcade flight game for Windows and Linux x86_64, built with Godot 4.8 Standard.
+The interface supports English and German. Press Esc to change Language.
+The gettext catalogs in Fortress/Localization use English source strings.
+Keep format placeholders intact when translating. The [pilot guide](Fortress/Instructions.txt)
+covers the controls, scoring, and all five sectors in English.
 
-![A fighter trades fire with a drone between the cranes of the orbital shipyard.](screenshots/shipyard.png)
+## Rendering in 0.7.1
 
-Fly low to hit a fuel depot, climb to clear a wall, then brake hard to let a Hunter overshoot. In **Orbital Fortress**, lining up a shot means matching your target’s altitude while the next obstacle is already closing in.
+Both chapters use Forward+ with a shadow-casting key light, cool fill and rim lights, and moderate SSAO. Check the Godot startup log for the active renderer. If Godot falls back to Compatibility, the SSAO pass is unavailable.
 
-## Download and play
+The six presses in The Foundry use HP37 V03. Keep the GLB and the three extracted textures with their import files under `Fortress/Gameplay/Obstacles`. Godot animates the Ram node and keeps its contact face aligned with the collider. Blender is not required to run the project.
 
-1. Open **Releases** on this repository and select the latest release.
-2. Under **Assets**, download the **Windows x64 ZIP**. The two archives labelled *Source code* contain the files from this public page.
-3. Extract the entire ZIP and run the included `.exe`. No Godot installation is required.
+## Run the game
 
-Press **Enter** or **A** to launch. Your first pilot starts in **Gateway**. Finish a sector to unlock the next one. Each pilot keeps separate medals, high scores, control settings and progress. Checkpoints last for the current flight.
+1. Import `Fortress/project.godot` in Godot.
+2. Wait for the asset import to finish and press F5.
+3. Select Chapter I with Up/Down. Select a sector with Left/Right on the title screen. Press Enter or A to launch.
 
-## Five sectors · 21 km
+Chapter I (The Fortress) contains all five playable sectors. In release builds, earn Bronze or better in each sector with the same pilot to unlock Chapter II (The Armada). Choose The Armada and press Enter or A to launch a six-minute horizontal shooter demo. The first five seconds are automatic. Move with the left stick or WASD, fire with RT or Space and use boost or brake to reposition. Refuel at the amber pump icons and collect pink cells to restore weapon charge. Defeat Warden by 02:00, navigate the striped bulkheads and survive the Observatory flythrough to 04:00. Destroy the three rotating targets on The Oculus and shoot the iris. The clock stops during this fight. Thread the presses in The Refinery and choose a star trail at the 230 km/h fork. The final 250 km/h channel features S-bends and twin cannons. Demo scores are temporary.
 
-| Sector | Distance | Flight plan |
-| --- | ---: | --- |
-| 01 · Gateway | 3,000 m | Learn the gates, follow the chevrons and try to hit all 32 targets in one flight. |
-| 02 · Sentinel | 3,500 m | Fight through defended fuel depots and take on Goliath. |
-| 03 · The Foundry | 4,000 m | Slip under hydraulic presses, circle the production core and fly the escape route. |
-| 04 · The Shipyard | 4,500 m | Weave between welding arcs and moving cargo. Two turns change your approach to the fleet. |
-| 05 · The Void | 6,000 m | Dodge mines, shake off Hunters and catch Leviathan before it jumps. |
+Destroy marked couriers for upgrades. Avoid enemy hulls and red-and-white deck guns even with the shield active. Tow the optional purple crate to one of three increasingly valuable receivers before its 45-second timer expires. Hit Warden’s four marked modules to expose the reactor.
 
-| The asteroid run | Pursuit of Leviathan |
-| :---: | :---: |
-| ![The fighter threads a gap between asteroids above the flight grid.](screenshots/asteroids.png) | ![The fighter attacks Leviathan’s engines as the jump timer counts down.](screenshots/leviathan.png) |
+Under **Esc → Audio**, adjust flight music separately for each chapter. Chapter II starts at 15%. Set it to 0% for a silent soundtrack. Chapter I starts at 0%.
 
-## Default controls
+New pilots start in Gateway. Completing each sector unlocks the next one.
+Records belong to the pilot who started the flight. Checkpoints last for one flight.
 
-| Action | Gamepad | Keyboard / mouse |
-| --- | --- | --- |
-| Move left / right | Left stick | A / D |
-| Climb / descend | Pull back / push forward on the right stick | S / W |
-| Fire | RT | Space or left mouse button |
-| Boost | A | Shift |
-| Brake | B | Ctrl |
-| Pause / open menu | Menu / Start | Esc |
+In the editor or a debug build, Chapter II is immediately playable without changing the pilot’s medals. Press F9 for unranked sector tests and Goliath practice. Switch chapters on the first row to test Chapter II at one of twenty time offsets with a selected weapon tier. F3 toggles performance statistics.
 
-Open **Controls** to remap inputs, reverse the altitude axis or toggle vibration on supported controllers. **Player profiles** also offers a single-stick layout. The interface follows your system language for German and defaults to English otherwise. Switch languages in the menu at any time. Voice alerts are in English.
+## Project layout
 
-## First flight tips
+| Path | Contents |
+| --- | --- |
+| `Fortress/Main.tscn`, `Fortress/Main.gd` | Entry point and flight loop |
+| `Fortress/Core/` | Input, pilot profiles and audio |
+| `Fortress/Gameplay/` | Fighter, enemies, obstacles and boss weapons |
+| `Fortress/Levels/` | Routes and encounters in Gateway, Sentinel, The Foundry, The Shipyard and The Void |
+| `Fortress/Rendering/` | Models, scenery, effects and shaders |
+| `Fortress/UI/` | HUD and menus |
+| `Fortress/Assets/` | Sounds, graphics and icons |
+| `SyncVersion.gd` | Desktop export version synchronization |
 
-- **Watch the diamond.** It marks your position on the flight plane. Compare the height beside it with the altitude range above your target.
-- **Shoot the yellow tanks.** Destroying a fuel depot refills your tank. Flying into one costs a life.
-- **Release the trigger between targets.** Your pulse laser recharges when you stop firing. A pink bar counts down a temporary weapon boost.
-- **Respect the walls.** A shield blocks incoming fire. It cannot protect you from a closing gate.
+## Export for Windows and Linux
 
-## Credits and notices
+Install matching Godot 4.8 export templates. Select **Project → Export** and choose **Windows Desktop** or **Linux**.
+The executable contains the game data and appears in the repository root.
 
-Built with [Godot Engine](https://godotengine.org/) 4.8. *Orbital Dawn* plays on the title and results screens.
+For a new release, edit `config/version` in `Fortress/project.godot`. Close the editor
+and run the following commands in the repository root with Godot on your PATH.
 
-This repository hosts public releases and documentation. The game source is maintained separately. [Godot and third-party notices](GODOT_NOTICES.txt) cover the engine and its components. They do not license the game or its artwork, music and recordings.
+```powershell
+godot --headless --path Fortress --script ../SyncVersion.gd
+godot --headless --path Fortress --import
+godot --headless --path Fortress --export-release "Windows Desktop"
+godot --headless --path Fortress --export-release "Linux"
+```
+
+On Linux, use `chmod +x fortress_0.7.1.x86_64` if a transfer removed the executable bit. New Linux installations use Godot’s per-user data directory for settings and pilots. See the pilot guide for details.
+
+Commit the project version, export presets, updated pilot guide and [changelog](CHANGELOG.md)
+together. Keep documentation and source comments in English. Track the Godot sidecar
+files ending in `.uid` and `.import`. Git ignores the generated executable and `.godot/` cache.

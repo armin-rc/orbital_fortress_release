@@ -1,5 +1,82 @@
 # Changelog
 
+## 0.7.1
+
+- Replace three boost cells with upgrades at 01:01, 02:22 and 03:31 in Chapter II. This brings the totals to 14 upgrades and 8 cells.
+- Give tiers 1–4 the fastest pulse rate during a boost. Tiers 5–6 gain 50% pulse damage and a glowing orange trail. The effect follows the current tier and ends on fighter loss.
+- Use the Chapter I impact sound for hits on the Chapter II fighter and keep controller vibration.
+
+## 0.7.0
+
+- Use Forward+ and a three-light studio rig with moderate SSAO across both chapters. Only the key light casts shadows. Keep the existing F9 tools without the lighting comparison controls.
+- Replace all six Foundry press models with HP37 V03. Godot retains control of the ram, collision, warnings, impact effects and sound. The paired Refinery presses are unchanged.
+- Preserve the 0.6.8 gameplay changes, including tier 6, shield pickups, both bonus routes and the voice settings.
+
+## 0.6.8
+
+- Localize the full Chapter II heading. Add tier 6 wing fire, two more upgrades, two fewer temporary boosts and three eight-second shields in place of three repairs.
+- Fill early Warden victories with scout formations. Add banking and smooth the bonus track entrances, exits and rail edges. Set the two runs to 230 and 250 km/h.
+- Silence the Chapter II intro and both chapters’ return-of-control speech. Retain the recordings and visual cues.
+
+## 0.6.7
+
+- Rework the 04:30 fork for 210 km/h and the 05:30 single channel for 240 km/h. Add vertical camera anticipation, illuminated chevrons and the original carrier turrets.
+- Award a collection bonus at 90% or 100% of the selected route. Keep the separate clean-run bonus.
+- Keep the overhead supports and shadows at full strength when the fighter passes underneath.
+
+## 0.6.6
+
+- Extend The Armada to six minutes of flight. Keep Warden at the end of the first two minutes. Add The Oculus at 04:00 and pause fuel use and the route clock during its fight.
+- Add The Refinery, seven double presses, a third freight contract and two branching bonus runs. The second run has fixed gun emplacements.
+- Frame the Observatory glass with overhead arches. Reduce Hunter contact grace to one second and check shielded hull contact. Reduce early repair drops. Distinguish the pink weapon boost from purple cargo.
+- Add six debug entry points. Update both interface languages and the pilot guide.
+
+## 0.6.5
+
+- Enable Chapter II in the editor and debug builds using the F9 build check. Release builds still require five qualifying medals on one pilot.
+- Add a Linux x86_64 preset, native user data storage and desktop version synchronization.
+- Give rear Hunters two seconds of nonlethal contact after entering view. Their bullets and vulnerability to player fire are unchanged.
+- Replace repeated life icons with a counter in Chapter II. Remove the bottom control strip. Play the Shipyard rapid-fire sound during the pink weapon reserve.
+- Detail the Observatory bulkheads and keep canopy reflections inside the glass section.
+
+## 0.6.4
+
+- Extend The Armada to four minutes with faster flight after Warden, twelve indestructible passages, a second cargo run and the Observatory canopy.
+- Raise Warden's total health from 72 to 87, increase firing frequency and add intermittent reactor volleys. Freeze fuel use and fuel warnings during the fight.
+- Add two early repair couriers, separate the fighter's HUD rows and reduce hull impact gain by 20%.
+- Add six debug entry points and update both language catalogs.
+
+## 0.6.3
+
+- Improve the opening fleet depth in The Armada. Mark lethal batteries and make collisions with hostile ships fatal.
+- Move supplies onto couriers, limit upgrade drops to three and let surviving tankers release fuel.
+- Tow optional cargo for up to 45 seconds. Choose a guarded receiver for 2,500, 5,000 or 10,000 points and an extra life pickup at the last stop.
+- Give Warden two guns, two cooling units and a shielded reactor with individual damage indicators.
+- Add a heavier hull impact in Chapter II. Add independent flight music controls for both chapters using Orbital Dawn, with a quieter mix during speech and pause.
+
+## 0.6.2
+
+- Extend The Armada to two minutes, with frontal formations, flank attacks, rear hunters, shield escorts and two launch bays.
+- Add Warden, a timed intermediate boss, and a salvage bonus for early victories.
+- Add fuel depletion, faster weapon drain, energy cells and an optional cargo delivery.
+- Refine drone models and install all six carrier guns before the hull enters view.
+- Add a debug-only horizontal stick speed setting and eight flight entry points.
+
+## 0.6.1
+
+- Add First Contact, a one-minute playable Chapter II demo. The fighter turns into a top-down side-scrolling encounter with two fighter classes and six tracking deck guns.
+- Add parallax fleet and orbital scenery, pickups, four special actions, local demo results and debug starting points.
+- Use the same Title screen menu label in both chapters and keep the selected chapter when returning.
+- Keep the five original sector definitions and medal records independent of demo flights.
+
+## 0.6.0
+
+- Add chapter selection and a new title background for The Armada.
+- Read existing medal records per pilot. Five Bronze medals or better unlock Chapter II.
+- Separate common bindings from chapter controls while retaining pilot settings.
+- Add debug-only Chapter II preview settings and English and German menu text.
+- Chapter II flights are planned for a later version.
+
 ## 0.5.8
 
 - Extended the standard Shipyard deck and centre line along the flight path. Both sides now open onto space throughout departure.
