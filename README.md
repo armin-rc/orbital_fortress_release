@@ -6,29 +6,29 @@
 
 Dive under a gate, line up a shot at a fuel depot and pull up before the next wall. Survive five isometric sectors and the camera swings overhead for a second chapter. Now the same fighter can fire in four directions, and enemies can come from all of them.
 
-**[What’s new](CHANGELOG.md)** · [Download and play](#download-and-play) · [Chapter I](#chapter-i-the-fortress) · [Chapter II](#chapter-ii-the-armada) · [Controls](#controls)
+**[What’s new in 0.7.4](CHANGELOG.md)** · [Download and play](#download-and-play) · [Chapter I](#chapter-i--the-fortress) · [Chapter II](#chapter-ii--the-armada) · [Controls](#controls)
 
 ## Download and play
 
-Open **Releases** on this repository and choose the latest release. Under **Assets**, download the game archive for your system. The two *Source code* archives contain the public repository files only.
+Open **Releases** and choose **Orbital Fortress 0.7.4**. Under **Assets**, download the game archive for your system. The two *Source code* archives contain the public repository files only.
 
 | Platform | Download | Launch |
 | --- | --- | --- |
 | Windows x64 | Windows ZIP | Extract the archive and run the included `.exe`. |
 | Linux x86_64 | Linux `.tar.gz` | Extract the archive, open a terminal in the game folder and run the `.x86_64` file. |
 
-For example, to launch version 0.7.1 on Linux, run these commands from the extracted folder. Adjust the filename for other versions.
+For example, to launch version 0.7.4 on Linux, run these commands from the extracted folder. Adjust the filename for other versions.
 
 ```sh
-chmod +x fortress_0.7.1.x86_64
-./fortress_0.7.1.x86_64
+chmod +x fortress_0.7.4.x86_64
+./fortress_0.7.4.x86_64
 ```
 
 No Godot installation is required. The game uses Godot’s Forward+ renderer. A Vulkan-capable graphics card with current drivers is recommended.
 
-Press **Enter** or **A** to start. Your first pilot begins in **Gateway**. Each pilot keeps separate progress, medals and high scores. You can switch between English and German in the menu. Cockpit voice alerts are in English.
+Press **Enter** or **A** to start. Your first pilot begins in **Gateway**. Each pilot keeps separate progress, medals and high scores. You can switch between English and German in the menu. Cockpit voice alerts are in English. Each chapter has its own flight music slider under **Audio**.
 
-## Chapter I: The Fortress
+## Chapter I — The Fortress
 
 **Full campaign · 5 sectors · 21 km**
 
@@ -48,17 +48,17 @@ Press **Enter** or **A** to start. Your first pilot begins in **Gateway**. Each 
 
 **First flight tip** — The diamond below your fighter marks its position on the flight plane. Match your altitude to the range above the target. Shoot yellow fuel tanks to refuel and release the trigger between targets to recharge your pulse laser.
 
-## Chapter II: The Armada
+## Chapter II — The Armada
 
-**Playable demo · 6 minutes of flight · 2 bosses**
+**Playable demo · 6 minutes of flight · 3 bosses**
 
 Earn **Bronze or better in all five Chapter I sectors with the same pilot**. Return to the title screen and select Chapter II with Up or Down.
 
 ![The fighter launches from a carrier deck in The Armada](screenshots/ch2_armada.png)
 
-- **The Armada** — Take control as the camera settles overhead. Hunt upgrade couriers and watch your six. A well-timed brake can send a pursuing Hunter flying past you.
-- **The Observatory** — Defeat The Warden, weave between striped bulkheads and fly beneath a glass canopy. Break the three rotating targets around The Oculus to expose its iris.
-- **The Refinery** — Time your run between hydraulic presses. Choose a route at the 230 km/h fork, then take on the final winding channel at 250 km/h.
+- **The Armada** — Take control as the camera settles overhead. Hunt upgrade couriers and watch your six. A well-timed brake can send a pursuing Hunter flying past you. Destroy The Warden’s guns and cooling units, then hit its reactor before 02:00.
+- **The Observatory** — Weave between striped bulkheads and fly beneath a glass canopy. Break the three rotating targets around The Oculus to expose its iris.
+- **The Refinery** — Time your run between hydraulic presses. Choose a route at the 265 km/h fork, then take on the final winding channel at 288 km/h.
 
 | Under the glass canopy | The Oculus |
 | :---: | :---: |
@@ -68,7 +68,13 @@ Earn **Bronze or better in all five Chapter I sectors with the same pilot**. Ret
 
 **How far will you carry the cargo?** The first receiver pays 2,500 points. The second pays 5,000. Reach the last one for 10,000 points and a chance to collect an extra fighter. You have 45 seconds. Lose the fighter or miss the deadline and the cargo is gone.
 
-The demo ends after six minutes on the flight clock. The clock stops during The Oculus fight. Demo scores do not count towards pilot records.
+### HM-06 · The Harvester
+
+At **06:00**, the last machine in The Refinery comes after you. When the cutters close, aim for the exposed shoulder joints. A broken arm sends its spinning cutter hurtling across the arena. Dodge the blade and shoot the large fragments for **250 points each**. Once both arms are gone and the debris clears, the furnace opens.
+
+The route clock and fuel consumption pause during The Oculus and The Harvester. Defeat The Harvester to finish the demo. Demo scores do not count towards pilot records.
+
+**Watch the enemy colours.** The longer you survive and the more fighters you bring down, the closer new arrivals shift from green to red. Red fighters can take more hits and fire faster, harder-hitting shots. Losing a fighter resets the difficulty for new arrivals.
 
 ## Controls
 
@@ -81,6 +87,8 @@ The demo ends after six minutes on the flight clock. The clock stops during The 
 | Boost | A | Shift |
 | Brake | B | Ctrl |
 | Pause and open menu | Menu / Start | Esc |
+| Freeze or resume without opening the menu | — | Pause |
+| Hide or restore the HUD, even while frozen | — | F4 |
 | Toggle full screen | — | F11 |
 
 In Chapter II, press **E** for a tracking shot, **Q** for a short shield, **X** to switch between focused and spread fire, and **B** for a smart bomb. Check **Controls** for your pilot’s gamepad assignments, remapping and vibration options.
