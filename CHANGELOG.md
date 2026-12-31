@@ -2,6 +2,26 @@
 
 [Back to the game overview](README.md)
 
+## 0.7.8 · Chapter II
+
+### Bonus runs
+
+- The upper lane stays at 285 km/h. The lower lane drops from 325 to 310 km/h and the final sprint from 375 to 350 km/h. The painted speeds match the new limits.
+- Fuel use pauses throughout both bonus runs. Removed the five pumps on the courses. All 23 other pumps remain in place.
+- If you lose a fighter during a run, your next fighter rejoins beyond the course with temporary protection. You keep points already earned and forfeit the completion bonus. After the final sprint, you have a short approach before The Harvester attacks. Losing your last fighter still ends the game.
+
+### Boss rewards
+
+- The Warden, The Oculus and The Harvester each drop a green repair pickup. Fly through it to recover up to 25 energy. Collect it at full health for 1,000 points. Regular repair pickups are unchanged.
+- After The Harvester explodes, you have four seconds to reach the pickup before autopilot takes over.
+
+## 0.7.7 · The Refinery and screenshots
+
+- A lit steel bridge leads into The Refinery. Open trusses give way to grating, pipes and staggered deck plates.
+- Repeated deck markings show lane speeds, star values and the extra fighter before the fork. Animated arrows guide the approach.
+- Full steering input in the final sprint now gives 52 m/s of lateral speed, up from 39 m/s. Lateral acceleration rises from 235 to 320 m/s². Small steering inputs retain their previous response.
+- In both chapters, F4 toggles information panels, including the performance display. Projectiles, pickups, targeting marks and fighter gauges remain visible. F4 works while frozen and preserves your F3 setting.
+
 ## 0.7.6 · Chapter II
 
 Changes since the public release of **0.7.4**, including the refinements from 0.7.5. Chapter I and all three Chapter II boss fights are unchanged.
