@@ -6,22 +6,22 @@
 
 Dive under a gate, line up a shot at a fuel depot and pull up before the next wall. Survive five isometric sectors and the camera swings overhead for a second chapter. Now the same fighter can fire in four directions, and enemies can come from all of them.
 
-**[What’s new in 0.7.4](CHANGELOG.md)** · [Download and play](#download-and-play) · [Chapter I](#chapter-i--the-fortress) · [Chapter II](#chapter-ii--the-armada) · [Controls](#controls)
+**[What’s new in 0.7.6](CHANGELOG.md)** · [Download and play](#download-and-play) · [Chapter I](#chapter-i--the-fortress) · [Chapter II](#chapter-ii--the-armada) · [Controls](#controls)
 
 ## Download and play
 
-Open **Releases** and choose **Orbital Fortress 0.7.4**. Under **Assets**, download the game archive for your system. The two *Source code* archives contain the public repository files only.
+Open **Releases** and choose **Orbital Fortress 0.7.6**. Under **Assets**, download the game archive for your system. The two *Source code* archives contain the public repository files only.
 
 | Platform | Download | Launch |
 | --- | --- | --- |
 | Windows x64 | Windows ZIP | Extract the archive and run the included `.exe`. |
 | Linux x86_64 | Linux `.tar.gz` | Extract the archive, open a terminal in the game folder and run the `.x86_64` file. |
 
-For example, to launch version 0.7.4 on Linux, run these commands from the extracted folder. Adjust the filename for other versions.
+For example, to launch version 0.7.6 on Linux, run these commands from the extracted folder. Adjust the filename for other versions.
 
 ```sh
-chmod +x fortress_0.7.4.x86_64
-./fortress_0.7.4.x86_64
+chmod +x fortress_0.7.6.x86_64
+./fortress_0.7.6.x86_64
 ```
 
 No Godot installation is required. The game uses Godot’s Forward+ renderer. A Vulkan-capable graphics card with current drivers is recommended.
@@ -58,13 +58,26 @@ Earn **Bronze or better in all five Chapter I sectors with the same pilot**. Ret
 
 - **The Armada** — Take control as the camera settles overhead. Hunt upgrade couriers and watch your six. A well-timed brake can send a pursuing Hunter flying past you. Destroy The Warden’s guns and cooling units, then hit its reactor before 02:00.
 - **The Observatory** — Weave between striped bulkheads and fly beneath a glass canopy. Break the three rotating targets around The Oculus to expose its iris.
-- **The Refinery** — Time your run between hydraulic presses. Choose a route at the 265 km/h fork, then take on the final winding channel at 288 km/h.
+- **The Refinery** — Time your run between hydraulic presses. Watch for Hunters waiting on the far side. They can still fire while the press is closed.
 
 | Under the glass canopy | The Oculus |
 | :---: | :---: |
 | ![Fighters pass beneath the curved supports of the Observatory](screenshots/ch2_observatory.png) | ![The fighter faces the glowing iris of The Oculus](screenshots/ch2_the_oculus.png) |
 
 ![Opposing hydraulic presses line the flight path through The Refinery](screenshots/ch2_the_refinery.png)
+
+### Pick your line
+
+At **04:30**, the track splits. Read the signs on approach. Your fighter accelerates once you pass the divider.
+
+| Lane | Speed | Stars | Reward for all 69 stars before bonuses |
+| --- | ---: | --- | ---: |
+| Upper · wider turns | 285 km/h | Silver | 17,250 points |
+| Lower · tighter turns | 325 km/h | Gold | 69,000 points and a chance at an extra fighter |
+
+At **05:30**, both routes lead to the same **375 km/h** sprint. The guns along the walls stay silent. Look ahead to the next bend as you chase 80 gold stars.
+
+**Plan your fuel stops.** A full tank lasts 25 seconds at cruise. Each of the 28 pumps restores up to 60 percentage points. Missing just one can leave you short of the next stop.
 
 **How far will you carry the cargo?** The first receiver pays 2,500 points. The second pays 5,000. Reach the last one for 10,000 points and a chance to collect an extra fighter. You have 45 seconds. Lose the fighter or miss the deadline and the cargo is gone.
 
@@ -74,7 +87,7 @@ At **06:00**, the last machine in The Refinery comes after you. When the cutters
 
 The route clock and fuel consumption pause during The Oculus and The Harvester. Defeat The Harvester to finish the demo. Demo scores do not count towards pilot records.
 
-**Watch the enemy colours.** The longer you survive and the more fighters you bring down, the closer new arrivals shift from green to red. Red fighters can take more hits and fire faster, harder-hitting shots. Losing a fighter resets the difficulty for new arrivals.
+**Watch the enemy colours.** The longer you survive and the more fighters you bring down, the closer new arrivals shift from green to red. Red fighters can take more hits and fire faster, harder-hitting shots. After a loss, new arrivals ease off, but the minimum threat rises at 02:00 and again at 04:00.
 
 ## Controls
 

@@ -2,6 +2,34 @@
 
 [Back to the game overview](README.md)
 
+## 0.7.6 · Chapter II
+
+Changes since the public release of **0.7.4**, including the refinements from 0.7.5. Chapter I and all three Chapter II boss fights are unchanged.
+
+### Bonus runs
+
+| Route | 0.7.4 | 0.7.6 | Full brake charge |
+| --- | ---: | ---: | ---: |
+| Upper lane · silver | 265 km/h | 285 km/h | 1.0 s |
+| Lower lane · gold | 265 km/h | 325 km/h | 0.7 s |
+| Final channel | 288 km/h | 375 km/h | 0.8 s |
+
+- Signs appear five seconds before the split. Acceleration starts on the straight once you pass the divider. Both runs still last 30 seconds.
+- The lower lane is 8% narrower and changes direction more often. Each lane has 69 stars. Silver stars pay 250 points each, gold stars pay 1,000. The lower lane also offers an extra fighter.
+- The final channel has tighter S-bends and 80 gold stars. The twin cannons remain visible but no longer fire.
+
+### Fuel and enemy fighters
+
+- Chapter II has 28 refuelling opportunities, up from 18 in 0.7.4. Each pump restores up to 60 percentage points of fuel. Cruise consumption rises from 3.6% to 4% per second. A full tank lasts 25 seconds at cruise. Fuel use pauses during boss fights.
+- Survival and recent kills determine the colour and strength of incoming fighters. Pilots with a high kill rate can reach maximum threat after 108 seconds of survival, down from 180.
+- At maximum threat, fighters have 3× base health and deal 2.1× base shot damage, up from 2.3× and 1.85× respectively. They fire 60% more often than at base strength.
+- Losing a fighter clears the survival and kill counters. Minimum threat rises to 25% at 02:00 and 50% at 04:00. Fighters already on screen keep their stats.
+
+### Hydraulic presses
+
+- Formations now spawn clear of the full travel of the press heads. Approaching fighters adjust their speed to stay clear of the machinery.
+- Hunters time their approach, wait in separate lanes when necessary and cross in pairs. They can still shoot while waiting. The press cycles are unchanged.
+
 ## 0.7.4 · Breakaway
 
 - The Harvester has darker armour, two 70 HP shoulder joints and a 180 HP furnace. The surviving arm moves faster. The molten iron jet deals 45 damage and Meltdown begins at 45 HP.
