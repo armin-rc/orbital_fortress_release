@@ -1,117 +1,124 @@
-# Orbital Fortress
+# Orbital Fortress · 0.9.4
 
-**Single-player arcade shooter · Windows and Linux x64 · Gamepad or keyboard · English and German**
+**Single-player arcade shooter · Windows x64 and Linux x86_64 · English and German**
 
-![Orbital Fortress title screen with the red and white fighter banking over a planet](screenshots/ch0_title.png)
+Fly five isometric sectors in **The Fortress**, then take the same fighter into a top-down battle in **The Armada**. You can play with a keyboard or a gamepad.
 
-Dive under a gate, line up a shot at a fuel depot and pull up before the next wall. Survive five isometric sectors and the camera swings overhead for a second chapter. Now the same fighter can fire in four directions, and enemies can come from all of them.
+## Start the game
 
-**[What’s new in 0.7.8](CHANGELOG.md)** · [Download and play](#download-and-play) · [Chapter I](#chapter-i--the-fortress) · [Chapter II](#chapter-ii--the-armada) · [Controls](#controls)
+Extract the entire archive before launching. The game data is built into the executable. You do not need to install Godot.
 
-## Download and play
+**Windows** — Open the extracted folder and double-click `fortress_0.9.4.exe`.
 
-Open **Releases** and choose **Orbital Fortress 0.7.8**. Under **Assets**, download the game archive for your system. The two *Source code* archives contain the public repository files only.
-
-| Platform | Download | Launch |
-| --- | --- | --- |
-| Windows x64 | Windows ZIP | Extract the archive and run `fortress_0.7.8.exe`. |
-| Linux x86_64 | Linux `.tar.gz` | Extract the archive, open a terminal in the game folder and run the `.x86_64` file. |
-
-For example, to launch version 0.7.8 on Linux, run these commands from the extracted folder. Adjust the filename for other versions.
+**Linux** — Open a terminal in the extracted folder and run the following commands. The first command restores execute permission if it was lost during extraction.
 
 ```sh
-chmod +x fortress_0.7.8.x86_64
-./fortress_0.7.8.x86_64
+chmod +x ./fortress_0.9.4.x86_64
+./fortress_0.9.4.x86_64
 ```
 
-No Godot installation is required. The game uses Godot’s Forward+ renderer. A Vulkan-capable graphics card with current drivers is recommended.
+At the title screen, use **Left / Right** to select a sector. Press **Enter** or **A** to launch. A new pilot starts in **Gateway** with three fighters, full energy and a full tank.
 
-Press **Enter** or **A** to start. Your first pilot begins in **Gateway**. Each pilot keeps separate progress, medals and high scores. You can switch between English and German in the menu. Cockpit voice alerts are in English. Each chapter has its own flight music slider under **Audio**.
+## Your first flight
 
-## Chapter I — The Fortress
+In Chapter I, the fighter moves forward automatically. Steer sideways and change altitude to line up your shots. The diamond below your fighter shows where you are over the flight path. Match the altitude next to the diamond to the height range shown above a target.
 
-**Full campaign · 5 sectors · 21 km**
+Watch the three bars beside your fighter.
 
-![The fighter flies between a docked ship and yellow assembly cranes in The Shipyard](screenshots/ch1_shipyard.png)
+| Bar | What it shows | What to do |
+| --- | --- | --- |
+| Mint | Hull energy | Collect green crosses to repair damage. |
+| Amber | Fuel | Shoot yellow fuel tanks in Chapter I. Fly through fuel pickups in Chapter II. |
+| Cyan | Weapon charge | Release the trigger between targets to recharge your weapon. |
 
-| Sector | Distance | Flight plan |
-| --- | ---: | --- |
-| 01 · Gateway | 3,000 m | Learn the gates, time your boosts and try to hit all 32 targets in one flight. |
-| 02 · Sentinel | 3,500 m | Fight through defended fuel depots and take on Goliath. |
-| 03 · The Foundry | 4,000 m | Slip under hydraulic presses and escape the production core. |
-| 04 · The Shipyard | 4,500 m | Dodge welding arcs and moving cargo as two turns change your approach to the fleet. |
-| 05 · The Void | 6,000 m | Evade mines, shake off Hunters and catch Leviathan before it jumps. |
-
-| The asteroid run | Pursuit of Leviathan |
-| :---: | :---: |
-| ![The fighter threads a gap in an asteroid field](screenshots/ch1_asteroids.png) | ![The fighter closes on Leviathan’s engines](screenshots/ch1_leviathan.png) |
-
-**First flight tip** — The diamond below your fighter marks its position on the flight plane. Match your altitude to the range above the target. Shoot yellow fuel tanks to refuel and release the trigger between targets to recharge your pulse laser.
-
-## Chapter II — The Armada
-
-**Playable demo · 6 minutes of flight · 3 bosses**
-
-Earn **Bronze or better in all five Chapter I sectors with the same pilot**. Return to the title screen and select Chapter II with Up or Down.
-
-![The fighter launches from a carrier deck in The Armada](screenshots/ch2_armada.png)
-
-- **The Armada** — Take control as the camera settles overhead. Hunt upgrade couriers and watch your six. A well-timed brake can send a pursuing Hunter flying past you. Destroy The Warden’s guns and cooling units, then hit its reactor before 02:00.
-- **The Observatory** — Weave between striped bulkheads and fly beneath a glass canopy. Break the three rotating targets around The Oculus to expose its iris.
-- **The Refinery** — Cross the lit steel bridge and time your run between hydraulic presses. Watch for Hunters waiting on the far side. They can still fire while the press is closed.
-
-| Under the glass canopy | The Oculus |
-| :---: | :---: |
-| ![Fighters pass beneath the curved supports of the Observatory](screenshots/ch2_observatory.png) | ![The fighter faces the glowing iris of The Oculus](screenshots/ch2_the_oculus.png) |
-
-![Opposing hydraulic presses line the flight path through The Refinery](screenshots/ch2_the_refinery.png)
-
-### Pick your line
-
-At **04:30**, the track splits. Look for the speeds, star values and extra fighter painted on the deck. Your fighter accelerates once you pass the divider.
-
-| Lane | Speed | Stars | Reward for all 69 stars before bonuses |
-| --- | ---: | --- | ---: |
-| Upper · wider turns | 285 km/h | Silver | 17,250 points |
-| Lower · tighter turns | 310 km/h | Gold | 69,000 points and a chance at an extra fighter |
-
-At **05:30**, both routes lead to the same **350 km/h** sprint. The guns along the walls stay silent. Look ahead to the next bend as you chase 80 gold stars.
-
-**Plan your fuel stops.** A full tank lasts 25 seconds at cruise. Each of the 23 pumps restores up to 60 percentage points. Fuel use pauses during boss fights and both bonus runs. Missing a pump between runs can leave you short of the next stop.
-
-**Missed a turn?** If you lose a fighter during a bonus run, your next fighter rejoins beyond the course with temporary protection. You keep the points already collected, but lose the completion bonus. Push the stick fully to make sharper turns in the final sprint.
-
-**How far will you carry the cargo?** The first receiver pays 2,500 points. The second pays 5,000. Reach the last one for 10,000 points and a chance to collect an extra fighter. You have 45 seconds. Lose the fighter or miss the deadline and the cargo is gone.
-
-### HM-06 · The Harvester
-
-At **06:00**, the last machine in The Refinery comes after you. When the cutters close, aim for the exposed shoulder joints. A broken arm sends its spinning cutter hurtling across the arena. Dodge the blade and shoot the large fragments for **250 points each**. Once both arms are gone and the debris clears, the furnace opens.
-
-The route clock and fuel consumption pause during The Oculus and The Harvester. Defeat The Harvester to finish the demo. Demo scores do not count towards pilot records.
-
-**After each boss**, fly through the green cross to restore up to 25 energy or earn 1,000 points at full health. After The Harvester, you have four seconds to reach it before autopilot takes over.
-
-**Watch the enemy colours.** The longer you survive and the more fighters you bring down, the closer new arrivals shift from green to red. Red fighters can take more hits and fire faster, harder-hitting shots. After a loss, new arrivals ease off, but the minimum threat rises at 02:00 and again at 04:00.
+The lightning bolts show your weapon tier. A pink bar replaces the cyan bar during a temporary weapon boost and counts down the remaining time.
 
 ## Controls
 
-| Action | Gamepad | Keyboard |
+These are the default bindings. Open **Esc → Controls** to check your pilot’s current assignments, remap actions or toggle gamepad vibration.
+
+| Action | Keyboard or mouse | Gamepad |
 | --- | --- | --- |
-| Move left or right | Left stick | A / D |
-| Chapter I · Climb or descend | Right stick back / forward | S / W |
-| Chapter II · Move up or down | Left stick up / down | W / S |
-| Fire | RT | Space |
-| Boost | A | Shift |
-| Brake | B | Ctrl |
-| Pause and open menu | Menu / Start | Esc |
-| Freeze or resume without opening the menu | — | Pause |
-| Hide or restore the information panels, even while frozen | — | F4 |
-| Toggle full screen | — | F11 |
+| Steer left or right | A / D | Left stick left / right |
+| Chapter I · Climb / descend | S / W | Right stick back / forward |
+| Chapter II · Move up / down | W / S | Left stick up / down |
+| Fire continuously | Hold Space or left mouse button | Hold RT |
+| Boost | Shift | A |
+| Brake | Ctrl | B |
+| Pause and open the menu | Esc | Menu / Start |
+| Confirm / go back | Enter / Esc | A / B |
 
-In Chapter II, press **E** for a tracking shot, **Q** for a short shield, **X** to switch between focused and spread fire, and **B** for a smart bomb. Check **Controls** for your pilot’s gamepad assignments, remapping and vibration options.
+### Chapter II actions
 
-## Credits and notices
+| Key | Action |
+| --- | --- |
+| E | Fire a tracking pulse at the nearest enemy. |
+| Q | Activate a short defensive shield. |
+| X | Switch between focused fire and spread fire. |
+| B | Trigger the smart bomb once per flight. |
 
-Built with [Godot Engine](https://godotengine.org/) 4.8. Soundtrack — *Orbital Dawn*.
+Chapter II uses available gamepad buttons for these actions. Check **Controls** to see how they fit around your existing boost and brake bindings.
 
-This repository hosts public releases and documentation. The game source is maintained separately. [Godot and third-party notices](GODOT_NOTICES.txt) cover the engine and its components. They do not license the game or its artwork, music and recordings.
+### Display and screenshots
+
+| Key | Action |
+| --- | --- |
+| F11 | Switch between full screen and windowed mode. |
+| F3 | Show or hide performance information. |
+| Pause | Freeze or resume the flight and audio without opening a menu. |
+| F4 | Hide or restore the information panels, even while frozen. |
+
+For a clean screenshot, press **Pause**, then **F4**. Shots, pickups and the gauges beside your fighter remain visible. Capture the image with your usual screenshot tool. Press **F4** again to restore the information panels and **Pause** to resume.
+
+## Progress and unlocks
+
+### Chapter I · The Fortress
+
+Complete **Gateway**, **Sentinel**, **The Foundry**, **The Shipyard** and **The Void** in order. Finishing a sector unlocks the next one, even if you earned no medal. Checkpoints last for the current flight only.
+
+**To unlock Chapter II, earn Bronze or better in all five sectors with the same pilot.** The title screen shows which sectors qualify. Use **Up / Down** to switch chapters, select **The Armada** and press **Enter** or **A**.
+
+**The Void** — Shoot the satellite at 2,170 m for a 25% repair before the first asteroid sprint. You have 90 seconds to stop Leviathan. Break all three engines, then fire into the exposed jump drive. You get three seconds before it fires back. If you lose a fighter, the damage you dealt carries over and you get up to 10 seconds back. If Leviathan jumps, the fight starts over.
+
+### Chapter II · The Armada
+
+Chapter II has four bosses. The final approach begins at 08:25 on the route clock. Allow extra time for boss fights and automatic turns.
+
+- **The Armada** — Destroy couriers to collect upgrades. Red fighters are tougher and hit harder than green ones. Destroy The Warden’s four outer modules and its reactor before 02:00.
+- **The Observatory** — Striped walls block shots from both sides. At 04:00, destroy the three rotating targets around The Oculus to expose its iris.
+- **The Refinery** — Dodge the hydraulic presses. Hunters may wait for the presses to open and then fly through in pairs. Your weapons are offline during both bonus runs.
+- **The Harvester** — At 06:00, shoot the shoulder joints when the cutters close. Dodge detached blades, even with a shield. Shoot large fragments for 250 points each. When the furnace opens, move clear of the warning line before the molten iron erupts.
+
+**Boss rewards** — Collect the green cross after each of the first three bosses for up to 25 hull energy or 1,000 points at full health. The Harvester’s reward is inside the Supply Station, just beyond the first hatch.
+
+- **The Citadel** — Choose a shield, a weapon upgrade or a second repair at the Supply Station. The pump fills your tank. Watch for attacks from behind as you leave.
+- **The Reactor** — The first turn reverses your flight direction. Steer in screen directions. The presses stay open during the blackout. Watch the warning lamps when power returns.
+- **The Abyss** — After the next turn, take the upper lane for the last fuel depot. Pick up a repair and a permanent weapon upgrade before the arena.
+- **The Sovereign** — The fighter faces the centre of a fixed orbit. Use the left stick or WASD to move in screen directions. Release to stop. Boost and brake change your speed. Break four armour nodes, three generators and the core. Your latest victory is saved in your pilot profile.
+
+**Fuel** — Aim for all 23 pumps before The Harvester. Each restores up to 60 percentage points. A full tank lasts 25 seconds at cruise and less under boost. Fuel use pauses during boss fights and both bonus runs.
+
+**Bonus runs** — Read the painted speeds and rewards on the deck. At 04:30, choose the wider upper lane at 285 km/h for silver stars or the tighter lower lane at 310 km/h for gold stars and a chance at an extra fighter. Acceleration starts after the divider. At 05:30, look ahead through the 350 km/h bends. The twin cannons are silent and a full brake charge lasts 0.8 seconds.
+
+**Missed a turn?** If you lose a fighter during a bonus run, your next fighter rejoins beyond the course with temporary protection. You keep the points already collected, but lose the completion bonus. Push the stick fully to make sharper turns in the final sprint.
+
+**Cargo tip** — Fly over a purple crate to pick it up and over a receiver to deliver it. You have 45 seconds. The three receivers pay 2,500, 5,000 and 10,000 points respectively. The last one also releases an extra fighter. Losing your fighter costs you the cargo.
+
+## Settings and pilot profiles
+
+Press **Esc** or **Menu / Start** to open the menu. Use **Left / Right** to change a setting.
+
+- **Language / Sprache** — Automatic selects German on German-language systems and English otherwise. Cockpit voice alerts remain in English.
+- **Graphics** — Choose your resolution and display mode. The game uses Godot’s Forward+ renderer. A Vulkan-capable GPU with current drivers is recommended.
+- **Audio** — Select an output device and adjust flight music separately for each chapter. Set the relevant music slider to zero to turn off flight music.
+- **Pilot profiles** — Each pilot keeps separate progress, medals, high scores and controls. Graphics, audio and language settings are shared.
+
+## Updates and notices
+
+The game works offline. By default it checks [GitHub Releases](https://github.com/armin-rc/orbital_fortress_release/releases) for a newer stable version at most once every 24 hours. Turn off **Check for updates on GitHub** in the Esc menu to disable the check. If an update appears on the title screen, click the notice or press **U** or gamepad **Y** to open GitHub. Downloads are manual.
+
+You can also set `ORBITAL_FORTRESS_OFFLINE=1` before launch. The check sends no pilot information or game results. GitHub receives the usual connection metadata.
+
+See [CHANGELOG.md](CHANGELOG.md) for the version history. [GODOT_NOTICES.txt](GODOT_NOTICES.txt) contains the Godot Engine and third-party notices.
+
+Built with Godot Engine 4.8 · Soundtrack *Orbital Dawn*
